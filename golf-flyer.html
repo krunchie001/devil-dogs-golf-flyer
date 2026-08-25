@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devil Dogs Golf Tournament - February 7, 2027</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .flyer {
+            width: 100%;
+            max-width: 800px;
+            background: linear-gradient(135deg, #ffffff 0%, #f5f5f5 100%);
+            border: 8px solid #d4a574;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #d4a574;
+            padding: 40px 30px;
+            text-align: center;
+            border-bottom: 5px solid #d4a574;
+        }
+        
+        .header h1 {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+        
+        .header p {
+            font-size: 18px;
+            font-weight: bold;
+            color: #ffffff;
+            margin-bottom: 5px;
+        }
+        
+        .bulldog-section {
+            text-align: center;
+            padding: 30px;
+            background: linear-gradient(135deg, rgba(212, 165, 116, 0.1) 0%, rgba(212, 165, 116, 0.05) 100%);
+        }
+        
+        .bulldog-ascii {
+            font-family: 'Courier New', monospace;
+            font-size: 32px;
+            line-height: 1.2;
+            color: #1a1a2e;
+            margin: 20px 0;
+            font-weight: bold;
+        }
+        
+        .event-details {
+            padding: 40px 30px;
+            background-color: #ffffff;
+        }
+        
+        .detail-row {
+            display: flex;
+            margin-bottom: 25px;
+            align-items: flex-start;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 15px;
+        }
+        
+        .detail-row:last-child {
+            border-bottom: none;
+        }
+        
+        .detail-icon {
+            color: #d4a574;
+            font-size: 28px;
+            margin-right: 20px;
+            min-width: 30px;
+        }
+        
+        .detail-content h3 {
+            color: #1a1a2e;
+            font-size: 18px;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+        
+        .detail-content p {
+            color: #333333;
+            font-size: 16px;
+            line-height: 1.5;
+        }
+        
+        .price-section {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #d4a574;
+            padding: 30px;
+            text-align: center;
+            margin: 30px;
+            border-radius: 15px;
+            border: 3px solid #d4a574;
+        }
+        
+        .price-section h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+        
+        .price {
+            font-size: 48px;
+            font-weight: bold;
+            color: #ffffff;
+        }
+        
+        .includes {
+            font-size: 14px;
+            color: #ffffff;
+            margin-top: 10px;
+            font-style: italic;
+        }
+        
+        .mission {
+            background: linear-gradient(135deg, rgba(212, 165, 116, 0.15) 0%, rgba(212, 165, 116, 0.05) 100%);
+            padding: 25px 30px;
+            text-align: center;
+            border-top: 3px solid #d4a574;
+            border-bottom: 3px solid #d4a574;
+        }
+        
+        .mission p {
+            color: #1a1a2e;
+            font-size: 16px;
+            font-weight: bold;
+            line-height: 1.6;
+        }
+        
+        .footer {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #d4a574;
+            padding: 30px;
+            text-align: center;
+            border-top: 5px solid #d4a574;
+        }
+        
+        .footer p {
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+        
+        .organization-name {
+            font-size: 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+        
+        @media print {
+            body {
+                background: white;
+            }
+            .flyer {
+                box-shadow: none;
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="flyer">
+        <!-- Header -->
+        <div class="header">
+            <h1>⛳ DEVIL DOGS GOLF TOURNAMENT ⛳</h1>
+            <p>SUPPORTING CHILDREN'S CHARITIES</p>
+        </div>
+        
+        <!-- Bulldog Section -->
+        <div class="bulldog-section">
+            <div class="bulldog-ascii">
+    ___
+   / o_o\
+  | (•_•) |
+  |  > < |
+   \ \_/ /
+    |___|
+    /| |\
+     | |
+    /| |\
+      ⛳
+            </div>
+            <p style="color: #1a1a2e; font-size: 18px; font-weight: bold;">SEMPER FIDELIS</p>
+        </div>
+        
+        <!-- Event Details -->
+        <div class="event-details">
+            <!-- Date -->
+            <div class="detail-row">
+                <div class="detail-icon">📅</div>
+                <div class="detail-content">
+                    <h3>Date</h3>
+                    <p><strong>February 7, 2027</strong></p>
+                </div>
+            </div>
+            
+            <!-- Location -->
+            <div class="detail-row">
+                <div class="detail-icon">📍</div>
+                <div class="detail-content">
+                    <h3>Location</h3>
+                    <p><strong>Chesterfield Top Golf</strong><br>St. Charles County, Missouri</p>
+                </div>
+            </div>
+            
+            <!-- Lunch Included -->
+            <div class="detail-row">
+                <div class="detail-icon">🍽️</div>
+                <div class="detail-content">
+                    <h3>Included</h3>
+                    <p><strong>Complimentary Lunch Provided</strong></p>
+                </div>
+            </div>
+            
+            <!-- Price -->
+            <div class="detail-row">
+                <div class="detail-icon">💰</div>
+                <div class="detail-content">
+                    <h3>Registration</h3>
+                    <p><strong>$100.00 Per Person</strong></p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Price Highlight Box -->
+        <div class="price-section">
+            <h2>Per Person</h2>
+            <div class="price">$100.00</div>
+            <div class="includes">Includes: Golf + Lunch</div>
+        </div>
+        
+        <!-- Mission Statement -->
+        <div class="mission">
+            <p>🐾 Military Order of the Devil Dogs 🐾<br>
+            <strong>Supporting St. Charles County Children's Charities</strong><br>
+            Your participation supports our mission to give back to the community</p>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <div class="organization-name">ST. CHARLES COUNTY DOG</div>
+            <div class="organization-name">MILITARY ORDER OF THE DEVIL DOGS</div>
+            <p>Semper Fidelis • Always Faithful</p>
+            <p style="margin-top: 15px; font-size: 12px;">For more information and registration, contact your local Devil Dogs chapter</p>
+        </div>
+    </div>
+</body>
+</html>
